@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Galivara Partner</title>
+    <meta name="description" content="Privacy Policy for the Galivara Partner mobile application.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #0f0f13;
+            color: #e0e0e6;
+            line-height: 1.75;
+            min-height: 100vh;
+        }
+
+        .gradient-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(180deg, rgba(99, 102, 241, 0.08) 0%, transparent 100%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 56px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.12);
+            color: #818cf8;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 100px;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: #8b8b9e;
+        }
+
+        .effective-date {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 13px;
+            color: #6b6b80;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            padding-left: 16px;
+            border-left: 3px solid #6366f1;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: 17px;
+            font-weight: 600;
+            color: #c8c8d8;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: #a0a0b4;
+            font-size: 15px;
+        }
+
+        ul, ol {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #a0a0b4;
+            font-size: 15px;
+        }
+
+        li::marker {
+            color: #6366f1;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+        }
+
+        .highlight-box {
+            background: rgba(99, 102, 241, 0.06);
+            border: 1px solid rgba(99, 102, 241, 0.15);
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            color: #b0b0c8;
+            margin-bottom: 0;
+        }
+
+        a {
+            color: #818cf8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #a5b4fc;
+            text-decoration: underline;
+        }
+
+        strong {
+            color: #d0d0e0;
+            font-weight: 600;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 10px;
+            padding: 16px 20px;
+        }
+
+        .contact-item .label {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #6b6b80;
+            margin-bottom: 4px;
+        }
+
+        .contact-item .value {
+            font-size: 14px;
+            color: #d0d0e0;
+        }
+
+        .footer {
+            margin-top: 64px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 13px;
+            color: #5a5a6e;
+        }
+
+        .toc {
+            margin-top: 32px;
+        }
+
+        .toc-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #6b6b80;
+            margin-bottom: 12px;
+        }
+
+        .toc ol {
+            list-style: none;
+            padding-left: 0;
+            counter-reset: toc-counter;
+        }
+
+        .toc li {
+            counter-increment: toc-counter;
+            margin-bottom: 4px;
+        }
+
+        .toc li a {
+            font-size: 14px;
+            color: #8b8b9e;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 0;
+            transition: color 0.2s;
+        }
+
+        .toc li a::before {
+            content: counter(toc-counter, decimal-leading-zero);
+            font-size: 12px;
+            font-weight: 600;
+            color: #4b4b60;
+            width: 24px;
+        }
+
+        .toc li a:hover {
+            color: #818cf8;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 16px 60px;
+            }
+            h1 {
+                font-size: 28px;
+            }
+            h2 {
+                font-size: 19px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    <div class="container">
+        <header class="header">
+            <div class="badge">Legal</div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Galivara Partner — Android Application</p>
+            <div class="effective-date">Effective Date: July 6, 2026</div>
+        </header>
+
+        <div class="card toc">
+            <div class="toc-title">Table of Contents</div>
+            <ol>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#information-we-collect">Information We Collect</a></li>
+                <li><a href="#how-we-use">How We Use Your Information</a></li>
+                <li><a href="#third-party-services">Third-Party Services</a></li>
+                <li><a href="#data-storage">Data Storage &amp; Security</a></li>
+                <li><a href="#data-retention">Data Retention</a></li>
+                <li><a href="#your-rights">Your Rights</a></li>
+                <li><a href="#push-notifications">Push Notifications</a></li>
+                <li><a href="#children">Children's Privacy</a></li>
+                <li><a href="#changes">Changes to This Policy</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ol>
+        </div>
+
+        <!-- Section 1 -->
+        <h2 id="introduction">1. Introduction</h2>
+        <p>
+            Welcome to <strong>Galivara Partner</strong> ("the App"), operated by <strong>Galivara</strong> ("we," "us," or "our").
+            This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our
+            Android mobile application designed for partner management on the Galivara marketplace platform.
+        </p>
+        <p>
+            By downloading, installing, or using the App, you agree to the collection and use of information
+            in accordance with this Privacy Policy. If you do not agree with the terms of this Privacy Policy,
+            please do not access or use the App.
+        </p>
+
+        <!-- Section 2 -->
+        <h2 id="information-we-collect">2. Information We Collect</h2>
+
+        <h3>2.1 Personal Information</h3>
+        <p>When you register and use the App, we may collect the following personal information:</p>
+        <ul>
+            <li><strong>Account Information:</strong> Full name, email address, phone number, password (hashed)</li>
+            <li><strong>Business Information:</strong> Store/business name, business address, business description</li>
+
+            <li><strong>Profile Data:</strong> Profile images, store logo, and other media you upload</li>
+        </ul>
+
+        <h3>2.2 Automatically Collected Information</h3>
+        <p>When you use the App, certain information is collected automatically:</p>
+        <ul>
+            <li><strong>Device Information:</strong> Device type, operating system version, unique device identifiers</li>
+            <li><strong>Push Notification Tokens:</strong> Firebase Cloud Messaging (FCM) tokens for delivering notifications</li>
+            <li><strong>Usage Data:</strong> Features accessed, actions taken within the App, timestamps</li>
+            <li><strong>Log Data:</strong> Error logs and crash reports for improving App stability</li>
+        </ul>
+
+        <h3>2.3 Transaction Data</h3>
+        <p>We collect data related to your business operations through the App, including:</p>
+        <ul>
+            <li>Product listings and inventory information</li>
+            <li>Order details, booking information, and fulfillment data</li>
+            <li>Customer interaction records and reviews</li>
+            <li>Sales analytics and commission calculations</li>
+            <li>Messaging content exchanged through the platform</li>
+        </ul>
+
+        <!-- Section 3 -->
+        <h2 id="how-we-use">3. How We Use Your Information</h2>
+        <p>We use the collected information for the following purposes:</p>
+        <ul>
+            <li><strong>Account Management:</strong> To create, maintain, and secure your partner account</li>
+            <li><strong>Order Processing:</strong> To facilitate order management, bookings, and fulfillment</li>
+            <li><strong>Communication:</strong> To send you push notifications about new orders, booking alerts, and important updates</li>
+            <li><strong>Analytics:</strong> To provide you with sales dashboards, performance metrics, and business insights</li>
+            <li><strong>Product Search:</strong> To index and make your products discoverable on the marketplace</li>
+            <li><strong>App Improvement:</strong> To analyze usage patterns, fix bugs, and improve App functionality</li>
+            <li><strong>Legal Compliance:</strong> To comply with applicable laws, regulations, and legal obligations</li>
+        </ul>
+
+        <!-- Section 4 -->
+        <h2 id="third-party-services">4. Third-Party Services</h2>
+        <p>The App integrates with the following third-party services that may collect and process your data according to their own privacy policies:</p>
+
+        <div class="card">
+            <ul>
+                <li><strong>Firebase (Google):</strong> Push notifications (FCM) and crash reporting — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
+                <li><strong>Meilisearch/Algolia:</strong> Product search indexing — <a href="https://www.algolia.com/policies/privacy/" target="_blank" rel="noopener">Algolia Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <p>We encourage you to review the privacy policies of these third-party services to understand how they handle your data.</p>
+
+        <!-- Section 5 -->
+        <h2 id="data-storage">5. Data Storage &amp; Security</h2>
+        <p>
+            We implement appropriate technical and organizational security measures to protect your personal information
+            against unauthorized access, alteration, disclosure, or destruction. These measures include:
+        </p>
+        <ul>
+            <li>Encrypted data transmission via HTTPS/TLS protocols</li>
+            <li>Hashed and salted password storage</li>
+            <li>Secure server infrastructure with access controls</li>
+            <li>Regular security audits and vulnerability assessments</li>
+        </ul>
+
+        <div class="highlight-box">
+            <p>
+                While we strive to use commercially acceptable means to protect your personal information,
+                no method of electronic storage or transmission over the Internet is 100% secure. We cannot
+                guarantee absolute security of your data.
+            </p>
+        </div>
+
+        <!-- Section 6 -->
+        <h2 id="data-retention">6. Data Retention</h2>
+        <p>
+            We retain your personal information for as long as your account is active or as needed to provide
+            you with our services. We may also retain your information as necessary to:
+        </p>
+        <ul>
+            <li>Comply with legal obligations (e.g., tax and accounting requirements)</li>
+            <li>Resolve disputes and enforce our agreements</li>
+            <li>Maintain business records as required by applicable law</li>
+        </ul>
+        <p>
+            When your data is no longer needed, we will securely delete or anonymize it in accordance with
+            our data retention procedures.
+        </p>
+
+        <!-- Section 7 -->
+        <h2 id="your-rights">7. Your Rights</h2>
+        <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+        <ul>
+            <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+            <li><strong>Correction:</strong> Request correction of inaccurate or incomplete personal data</li>
+            <li><strong>Deletion:</strong> Request deletion of your personal data, subject to legal obligations</li>
+            <li><strong>Data Portability:</strong> Request a machine-readable copy of your data</li>
+            <li><strong>Withdraw Consent:</strong> Withdraw your consent for data processing at any time</li>
+            <li><strong>Objection:</strong> Object to the processing of your personal data for certain purposes</li>
+        </ul>
+        <p>
+            To exercise any of these rights, please contact us using the details provided in the
+            <a href="#contact">Contact Us</a> section below. We will respond to your request within 30 days.
+        </p>
+
+        <!-- Section 8 -->
+        <h2 id="push-notifications">8. Push Notifications</h2>
+        <p>
+            The App uses Firebase Cloud Messaging (FCM) to deliver push notifications. These notifications
+            may include alerts about:
+        </p>
+        <ul>
+            <li>New orders and booking requests</li>
+            <li>Order status updates</li>
+            <li>Platform announcements and updates</li>
+            <li>Messages from administrators or customers</li>
+        </ul>
+        <p>
+            You can manage or disable push notifications at any time through your device's notification
+            settings. Disabling push notifications will not affect the core functionality of the App,
+            but you may miss important order alerts.
+        </p>
+
+        <!-- Section 9 -->
+        <h2 id="children">9. Children's Privacy</h2>
+        <p>
+            The App is not intended for use by individuals under the age of 18. We do not knowingly collect
+            personal information from children under 18. If we discover that we have inadvertently collected
+            personal information from a child under 18, we will take steps to delete such information promptly.
+            If you believe that a child has provided us with personal information, please contact us immediately.
+        </p>
+
+        <!-- Section 10 -->
+        <h2 id="changes">10. Changes to This Privacy Policy</h2>
+        <p>
+            We may update this Privacy Policy from time to time to reflect changes in our practices, technology,
+            legal requirements, or other factors. We will notify you of any material changes by:
+        </p>
+        <ul>
+            <li>Posting the updated Privacy Policy within the App</li>
+            <li>Sending a push notification or email about the changes</li>
+            <li>Updating the "Effective Date" at the top of this page</li>
+        </ul>
+        <p>
+            We encourage you to review this Privacy Policy periodically. Your continued use of the App after
+            any changes constitutes your acceptance of the updated Privacy Policy.
+        </p>
+
+        <!-- Section 11 -->
+        <h2 id="contact">11. Contact Us</h2>
+        <p>
+            If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices,
+            please contact us:
+        </p>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <div class="label">Developer</div>
+                <div class="value">Boregowda</div>
+            </div>
+            <div class="contact-item">
+                <div class="label">Email</div>
+                <div class="value"><a href="mailto:galiavara.com@gmail.com">galiavara.com@gmail.com</a></div>
+            </div>
+            <div class="contact-item">
+                <div class="label">Website</div>
+                <div class="value"><a href="https://galivara.com" target="_blank" rel="noopener">galivara.com</a></div>
+            </div>
+            <div class="contact-item">
+                <div class="label">App</div>
+                <div class="value">Galivara Partner</div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Galivara. All rights reserved.</p>
+            <p style="margin-top: 8px;">This privacy policy was last updated on July 6, 2026.</p>
+        </footer>
+    </div>
+</body>
+</html>
